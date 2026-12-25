@@ -1,6 +1,6 @@
 # Hi, I'm Verya Monjezi
 
-I am a PhD student at the University of Illinois Chicago. I do research on testing LLM systems, and on finding fairness bugs in machine learning software.
+I am a PhD Candidate at the University of Illinois Chicago. I do research on testing LLM systems, and on finding fairness bugs in machine learning software.
 
 ## Selected papers
 
